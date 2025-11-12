@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #111;
+  color: #fff;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px 20px 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #0ff;
+  text-shadow: 0 0 8px #0ff, 0 0 20px #0ff;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #0ff;
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  gap: 10px;
+}
+
+#dreamInput {
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: none;
+  min-width: 220px;
+  background: #222;
+  color: #0ff;
+  box-shadow: 0 0 5px #0ff, 0 0 15px #0ff;
+}
+
+#addDreamBtn {
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(45deg, #00f0ff, #0072ff);
+  color: #fff;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 0 5px #00f0ff, 0 0 15px #0072ff;
+}
+
+#addDreamBtn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #00f0ff, 0 0 35px #0072ff;
+}
+
+.dream-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.dream-card {
+  min-width: 200px;
+  max-width: 220px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 0 5px #0ff, 0 0 15px #0ff;
+  transition: transform 0.4s, box-shadow 0.4s, background 0.5s;
+  color: #0ff;
+}
